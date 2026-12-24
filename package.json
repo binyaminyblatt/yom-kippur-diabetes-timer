@@ -58,7 +58,7 @@
     "@fontsource/outfit": "^5.3.0",
     "@fontsource/rubik": "^5.3.0",
     "@readium/speech": "^0.8.1",
-    "axios": "^1.7.9",
+    "axios": "^1.23.0",
     "cors": "^2.8.5",
     "electron-updater": "^6.8.9",
     "express": "^4.21.2",
